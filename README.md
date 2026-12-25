@@ -1,6 +1,6 @@
-# حياة طيّبة
+# نكمل بعد الصلاة
 
-صفحة تطبيق «حياة طيّبة» للأندرويد وسياسة الخصوصية:
+صفحة تطبيق «نكمل بعد الصلاة» للأندرويد وسياسة الخصوصية:
 https://idudhbebedjjaaaa.github.io/hayat-tayyiba/
 
-اكتبلنا من [صفحة المراسلة](https://github.com/idudhbebedjjaaaa/hayat-tayyiba/issues). الصفحة عامة وبتنقرا من الكل، فلا تكتب فيها شي خاص.
+اكتب إلينا من [صفحة المراسلة](https://github.com/idudhbebedjjaaaa/hayat-tayyiba/issues). الصفحة عامة يقرؤها الجميع، فلا تكتب فيها شيئًا خاصًا.

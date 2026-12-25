@@ -22,7 +22,7 @@ a:target,a:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border
 .scene img{position:absolute;top:0;left:50%;height:100%;width:calc(400*var(--u));max-width:none;transform:translateX(-50%)}
 .five{position:absolute;top:calc(309*var(--u));left:50%;width:calc(400*var(--u));margin:0 0 0 calc(-200*var(--u));padding:0;display:flex;direction:rtl;color:#fff;font-weight:500;font-size:clamp(14px,calc(15*var(--u)),21px);line-height:1.5;text-align:center}
 .five span{flex:1}
-.hero h1{position:absolute;z-index:1;top:calc(20*var(--u));right:calc(18*var(--u));color:#fff;font-size:calc(68*var(--u));line-height:1.08}
+.hero h1{position:absolute;z-index:1;top:calc(10*var(--u));right:calc(18*var(--u));color:#fff;font-size:calc(52*var(--u));line-height:1.06}
 .hero h1 span{display:block}
 .lead{padding:22px 20px 0;max-width:600px;margin:0 auto}
 .lead p.what{font-size:20px;line-height:1.75}
@@ -75,7 +75,7 @@ a:target,a:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border
 .row{margin:0;padding:0 0 12px}}
 @media(min-width:1160px){:root{--u:1.86px}
 body{font-size:19px}h2{font-size:30px}
-.hero h1{right:calc(50% - 540px);top:34px;font-size:112px}
+.hero h1{right:calc(50% - 540px);top:44px;font-size:78px}
 .hero h1 span{display:inline}
 .lead{position:absolute;z-index:1;top:166px;right:calc(50% - 540px);width:500px;margin:0;padding:0;color:#fff;text-align:start}
 .lead p.what{font-size:22px;line-height:1.65}
