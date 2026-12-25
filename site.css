@@ -3,7 +3,7 @@
 @font-face{font-family:Verse;src:url(fonts/verse.woff2) format("woff2");font-display:swap}
 :root{color-scheme:light dark;--bg:#eef2ec;--ink:#13241f;--mut:#4a5c55;--line:#c6d2c7;--pri:#14586f;--on:#fff;--ps:#dcebee;--leaf:#1d7548;--gold:#c99a34;--sky:#174f8c;--u:.25vw;
 --k1:polygon(6% 4%,95% 0,100% 93%,3% 100%);--k2:polygon(0 7%,93% 2%,98% 96%,8% 100%);--k3:polygon(4% 0,100% 6%,94% 100%,0 94%)}
-@media(prefers-color-scheme:dark){:root{--bg:#0e1614;--ink:#edf2ea;--mut:#b0beb7;--line:#33433c;--pri:#8fd3e0;--on:#062a33;--ps:#1d3a42;--leaf:#80d8a2;--gold:#e3c274;--sky:#0b122c}}
+@media(prefers-color-scheme:dark){:root{--bg:#0a1120;--ink:#f3ead6;--mut:#b5bdcf;--line:#2b3855;--pri:#93d0e4;--on:#062a33;--ps:#24385c;--leaf:#7ed3a0;--gold:#e6c476;--sky:#0a1120}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.85 Text,"Segoe UI",Tahoma,sans-serif;overflow-wrap:break-word}
