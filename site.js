@@ -12,7 +12,7 @@
     all('.soon,.soon-en', function (e) { e.hidden = true; });
   }).catch(function () {});
 
-  /* s1.webp to s4.webp: only the pictures that are there are shown */
+  /* s1.webp to s5.webp: only the pictures that are there are shown */
   all('.row li', function (li) {
     var i = li.querySelector('img');
     i.onload = function () { li.hidden = false; document.getElementById('shots').hidden = false; };
