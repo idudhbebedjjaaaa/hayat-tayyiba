@@ -86,3 +86,7 @@ a:target,a:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.band,.scene{display:none}}
 .lost{padding-bottom:64px}.lost .btn{margin:14px 0 20px}
+/* numbered steps */
+.steps{list-style:none;padding:0;margin:14px 0 0;counter-reset:s;display:grid;gap:12px}
+.doc .steps li,.steps li{position:relative;margin:0;padding:16px 66px 16px 18px;border-radius:20px;background:var(--card);box-shadow:var(--sh)}
+.doc .steps li:before,.steps li:before{counter-increment:s;content:counter(s);position:absolute;right:16px;top:14px;left:auto;width:36px;height:36px;display:grid;place-items:center;border-radius:4px 16px 4px 16px;background:var(--ps);color:var(--pri);font-weight:600;font-size:18px;margin:0}
